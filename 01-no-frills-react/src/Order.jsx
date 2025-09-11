@@ -96,13 +96,15 @@ export default function Order() {
           {loading ? (
             <h1>Loading Pizzas</h1>
           ) : (
-            <Pizza
-              name={selectedPizza.name}
-              description={selectedPizza.description}
-              image={selectedPizza.image}
-            />
+            <div className="order-pizza">
+              <Pizza
+                name={selectedPizza.name}
+                description={selectedPizza.description}
+                image={selectedPizza.image}
+              />
+              <p>{price}</p>
+            </div>
           )}
-          <p>{price}</p>
         </div>
       </form>
     </div>
